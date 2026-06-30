@@ -1,0 +1,25 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Build output
+**/build/
+
+# Keystore files (NU urca parolele/cheile de semnare!)
+*.jks
+*.keystore
+
+# Logs
+*.log
